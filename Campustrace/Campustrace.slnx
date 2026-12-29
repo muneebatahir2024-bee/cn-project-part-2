@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Campustrace.client/Campustrace.client.csproj" />
+  <Project Path="Campustrace.server/Campustrace.server.csproj" />
+</Solution>
